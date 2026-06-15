@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kaushiki ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+overflow-x:hidden;
+color:white;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+max-width:800px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.3rem;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:white;
+color:#ff4d6d;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.section p{
+max-width:800px;
+margin:auto;
+font-size:1.2rem;
+line-height:1.8;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.gallery img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+
+.final{
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("memory4.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px;
+}
+
+.final h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.final p{
+font-size:1.3rem;
+max-width:800px;
+margin:auto;
+line-height:1.8;
+}
+
+.heart{
+position:fixed;
+top:-10px;
+color:white;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+}
+
+footer{
+padding:40px;
+text-align:center;
+font-size:1rem;
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Dear Kaushiki ❤️</h1>
+
+<p>
+Before anything else...
+Thank you for opening this page.
+This is not just a website.
+It's a small piece of my heart.
+</p>
+
+<a href="#message" class="btn">Read My Message 💌</a>
+</div>
+</section>
+
+<section id="message" class="section">
+<h2>A Message From Arnab</h2>
+
+<p>
+Kaushiki,
+
+I know you're upset with me.
+
+Maybe I said something wrong.
+Maybe I made mistakes.
+Maybe I hurt you without even realizing it.
+
+But one thing I want you to know is that our friendship means a lot to me.
+
+You are one of those people who made ordinary days feel special.
+And that's something I can never ignore.
+</p>
+</section>
+
+<section class="section">
+<h2>Some Memories 📸</h2>
+
+<p>
+These moments may look like just photographs to others,
+but for me they hold memories, laughter and conversations
+that I never want to lose.
+</p>
+<div class="gallery">
+    <img src="kaushiki.jpg.jpeg">
+    <img src="selfie.jpg.jpeg">
+    <img src="memory1.jpg.jpeg">
+    <img src="memory2.jpg.jpeg">
+    <img src="memory3.jpg.jpeg">
+
+    
+</div>
+
+
+
+</section>
+
+<section class="section">
+<h2>Why You Matter 🌹</h2>
+
+<p>
+You have been a wonderful friend.
+
+You listened when I needed someone.
+You stayed when many others left.
+
+And no matter how things are right now,
+I will always be grateful for every moment,
+every conversation and every memory we shared.
+</p>
+</section>
+
+<section class="section">
+<h2>I'm Sorry 🥺</h2>
+
+<p>
+I don't expect everything to become normal instantly.
+
+I just want you to know that if I hurt you,
+I'm truly sorry.
+
+Not because I want to win an argument.
+
+But because your friendship is more valuable
+than my ego.
+</p>
+</section>
+
+<section class="final">
+<h1>Will You Forgive Me? ❤️</h1>
+
+<p>
+No matter how angry you are today,
+I hope one day you'll remember that this message
+came from someone who genuinely values your friendship.
+
+Thank you for reading till the end.
+
+— Arnab
+</p>
+
+<br>
+<audio id="song" autoplay loop controls>
+    <source src="song.mp3.mpeg" type="audio/mpeg">
+</audio>
+
+
+
+<button class="btn" onclick="document.getElementById('song').play()">
+    A Song For You 🎵
+</button>
+
+</a>
+</section>
+
+<footer>
+Made with ❤️ by Arnab
+</footer>
+
+<script>
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
